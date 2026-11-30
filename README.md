@@ -31,7 +31,7 @@ Before your own setup is complete, you can log in to our platform using the foll
 
 pip install -r requirements.txt
 
-<img width="2853" height="1825" alt="12" src="https://github.com/user-attachments/assets/19896350-fa77-411f-903e-998eb805ece8" />
+<img width="1984" height="1853" alt="14" src="https://github.com/user-attachments/assets/8a5789bf-c280-4e62-a904-385cd3f0f5ab" />
 
 <img width="2463" height="1886" alt="13" src="https://github.com/user-attachments/assets/9d518c0b-d9ea-4f88-9abd-6e8390b795c6" />
 
@@ -39,8 +39,6 @@ pip install -r requirements.txt
 
  run.py
  
-<img width="1984" height="1853" alt="14" src="https://github.com/user-attachments/assets/8a5789bf-c280-4e62-a904-385cd3f0f5ab" />
-
 <img width="2459" height="1827" alt="15" src="https://github.com/user-attachments/assets/46403bd9-5ce9-4358-bd7b-0443413f3eef" />
 
 The default address is `http://127.0.0.1:5012`.
