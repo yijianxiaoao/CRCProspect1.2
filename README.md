@@ -15,12 +15,14 @@ Before your own setup is complete, you can log in to our platform using the foll
 |---|---|---|---|
 | **PyCharm Community / PyCharm** | Optional, recommended | Edits code, configures the Python environment, and runs the project | [Download PyCharm](https://www.jetbrains.com/pycharm/download/) |
 | **MySQL Community Server 8.0/8.4 LTS** | Required | Stores research data and account information | [Download MySQL Installer](https://dev.mysql.com/downloads/installer/) · [Download MySQL Server](https://dev.mysql.com/downloads/mysql/) |
-| **Python 3.12 (64-bit)** | Required | Runs the Flask application and installs Python dependencies | [Download Python](https://www.python.org/downloads/windows/) |
+| **Python 3.14 (64-bit)** | Required | Runs the Flask application and installs Python dependencies | [Download Python](https://www.python.org/downloads/windows/) |
 | **Microsoft Edge or Google Chrome** | Required | Accesses the web application | [Download Google Chrome](https://www.google.com/chrome/) |
 
 ##2. Running the Platform
 
 Use a Python virtual environment and install the dependencies:
+<img width="3522" height="1883" alt="11" src="https://github.com/user-attachments/assets/5717891c-ae2b-4b4c-ac68-0536b3ece11e" />
+<img width="2853" height="1825" alt="12" src="https://github.com/user-attachments/assets/e838b4c2-8809-4aa5-b702-025fad77d05c" />
 
 ```bash
 python -m venv .venv
