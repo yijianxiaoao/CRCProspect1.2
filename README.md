@@ -8,7 +8,7 @@ Before your own setup is complete, you can log in to our platform using the foll
 
 (2)  Login account: admin
 
-    Password: 1264383161HQ
+    Password: 1264383161CRC
 
 ##1.Software Installation
 | Software | Requirement | Purpose | Official Download |
