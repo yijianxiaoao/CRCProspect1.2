@@ -6,8 +6,8 @@ Before your own setup is complete, you can log in to our platform using the foll
 
 (1) Website: http://crc.longshanhq.com
 
-(2) Login account: admin
-
+(2) 
+    Login account: admin
     Password: 1264383161HeQi
 
 ##1.Software Installation
