@@ -3,8 +3,11 @@
 In our paper, we present CRC-Prospect, an interactive platform grounded in prospect theory that integrates questionnaire capture, construct derivation, statistical modeling, and audit-ready reporting.
 
 Before your own setup is complete, you can log in to our platform using the following website and account credentials to view its structure and content:
+
 (1) Website: http://crc.longshanhq.com
+
 (2) Login account: admin
+
     Password: 1264383161HeQi
 
 ##1.Software Installation
