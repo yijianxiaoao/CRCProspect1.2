@@ -10,7 +10,8 @@ Before your own setup is complete, you can log in to our platform using the foll
 
     Password: 1264383161CRC
 
-##1.Software Installation
+## 1. Software Installation
+
 | Software | Requirement | Purpose | Official Download |
 |---|---|---|---|
 | **PyCharm Community / PyCharm** | Optional, recommended | Edits code, configures the Python environment, and runs the project | [Download PyCharm](https://www.jetbrains.com/pycharm/download/) |
@@ -18,7 +19,7 @@ Before your own setup is complete, you can log in to our platform using the foll
 | **Python 3.14 (64-bit)** | Required | Runs the Flask application and installs Python dependencies | [Download Python](https://www.python.org/downloads/windows/) |
 | **Microsoft Edge or Google Chrome** | Required | Accesses the web application | [Download Google Chrome](https://www.google.com/chrome/) |
 
-##2. Running the Platform
+## 2. Running the Platform
 
 (1)Use a Python virtual environment
 
