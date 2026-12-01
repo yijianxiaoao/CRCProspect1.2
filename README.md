@@ -41,7 +41,13 @@ pip install -r requirements.txt
  
 <img width="2459" height="1827" alt="15" src="https://github.com/user-attachments/assets/46403bd9-5ce9-4358-bd7b-0443413f3eef" />
 
+（4）Log in to the platform
+
 The default address is `http://127.0.0.1:5012`.
+
+<img width="2595" height="1117" alt="16" src="https://github.com/user-attachments/assets/376bd4f0-3c81-4a87-83d5-598a3fbb5c69" />
+
+<img width="2337" height="686" alt="17" src="https://github.com/user-attachments/assets/5c6986d4-a7b5-434d-8505-39eb101b3b12" />
 
 ## 3. Questionnaire-to-System Variable Mapping
 
