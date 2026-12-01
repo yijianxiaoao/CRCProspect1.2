@@ -106,7 +106,7 @@ The project uses reproducible simulated data. The data-generating function is lo
 app/service/seed.py
 ```
 
-By default, it generates 1,600 simulated study participants. The random seed is `20260929`. The model includes the following relationships:
+By default, it generates 1,600 simulated study participants. The model includes the following relationships:
 
 - Representativeness, availability, and anchoring biases reduce screening intention.
 - Health literacy, self-efficacy, disease cognition, and service accessibility increase willingness to undergo screening.
